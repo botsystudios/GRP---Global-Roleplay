@@ -13,10 +13,21 @@
 @media(max-width:850px){.links{display:none}.menu-btn{display:block}.hero{grid-template-columns:1fr;padding:65px 0 70px;text-align:center}.hero p{margin-inline:auto}.hero-actions,.hero-note{justify-content:center}.visual{min-height:360px}.orb{width:290px;height:290px}.ring{width:330px;height:330px}.ring.two{width:380px;height:380px}.crest-large{width:150px;height:150px;font-size:55px}.fc1{right:4%}.fc2{left:4%}.grid3{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:30px}.community{align-items:flex-start;flex-direction:column}.mobile-panel.open{display:flex;flex-direction:column;gap:0;padding:8px 20px 18px;border-top:1px solid var(--line)}.mobile-panel a{padding:11px 0;color:var(--muted)}}
 @media(max-width:580px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand{font-size:14px}.nav-actions .btn{display:none}.hero{min-height:auto;padding:58px 0}.hero h1{font-size:49px}.hero p{font-size:16px}.visual{min-height:300px}.orb{width:235px;height:235px}.ring{width:280px;height:280px}.ring.two{width:320px;height:320px}.crest-large{width:125px;height:125px;border-radius:36px;font-size:46px}.float-card{font-size:11px;padding:10px 12px}.fc1{top:18px}.fc2{bottom:25px}.stats{grid-template-columns:1fr;margin-top:0}.stat{padding:16px}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.grid3,.rules-grid,.form-grid{grid-template-columns:1fr}.section{padding:72px 0}.section-head{margin-bottom:28px}.card{padding:23px}.community{padding:28px}.ad-box{padding:25px;align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* GRP brand bar inspired by the Botsy-style layout */
+.announcement{background:linear-gradient(90deg,#102b70,#174b9e 55%,#087da9);color:#fff;border-bottom:1px solid #8ccaff33;font-size:10px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+.announcement-inner{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.announcement-message{display:flex;align-items:center;gap:9px;min-width:0}
+.announcement-dot{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#78e3ff;box-shadow:0 0 12px #78e3ff;animation:announcementPulse 1.8s ease-in-out infinite}
+.announcement-divider{opacity:.55}
+.announcement a{color:#fff;white-space:nowrap;transition:opacity .2s}
+.announcement a:hover{opacity:.72}
+@keyframes announcementPulse{50%{opacity:.4;box-shadow:0 0 3px #78e3ff}}
+@media(max-width:560px){.announcement{font-size:8px;letter-spacing:.09em}.announcement-inner{min-height:32px;gap:8px}.announcement-message{gap:6px}.announcement-divider{display:none}.announcement a{font-size:8px}}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap nav">
+<header class="topbar"><div class="announcement"><div class="wrap announcement-inner"><span class="announcement-message"><span class="announcement-dot"></span> YOUR WORLD. YOUR STORY. <span class="announcement-divider">/</span> WELCOME TO GLOBAL ROLEPLAY</span><a href="https://discord.gg/lrpeh" target="_blank" rel="noopener">JOIN THE COMMUNITY <span aria-hidden="true">↗</span></a></div></div><div class="wrap nav">
 <a class="brand" href="#home" aria-label="GRP home"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a>
 <nav class="links" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="rules.html">Rules</a><a href="reports.html">Reports & Appeals</a><a href="ad.html">Our Ad</a></nav>
 <div class="nav-actions"><button class="iconbtn" id="themeToggle" aria-label="Toggle colour theme">☼</button><a class="btn" href="https://discord.gg/lrpeh" target="_blank" rel="noopener">Join GRP ↗</a><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button></div>

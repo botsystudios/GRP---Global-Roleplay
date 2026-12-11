@@ -1,4 +1,97 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b70"><meta name="description" content="How to submit a report or appeal through the official GRP support channels."><title>Reports & Appeals | GRP</title><link rel="stylesheet" href="styles.css"></head><body>
-<header class="topbar"><div class="announcement"><div class="wrap announcement-inner"><span class="announcement-message"><i class="pulse"></i> YOUR WORLD. YOUR STORY. / GLOBAL ROLEPLAY</span><a href="https://discord.gg/lrpeh" target="_blank" rel="noopener">JOIN THE COMMUNITY ↗</a></div></div><div class="wrap nav"><a class="brand" href="index.html"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a><nav class="links"><a href="index.html">Home</a><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="news.html">News</a><a href="faq.html">FAQ</a></nav><div class="nav-actions"><button class="theme-btn" id="themeToggle" aria-label="Toggle colour theme">☼</button><a class="btn" href="https://discord.gg/lrpeh" target="_blank" rel="noopener">Join GRP ↗</a><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button></div></div><nav class="mobile-panel" id="mobilePanel"><a href="index.html">Home</a><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="rules.html">Rules</a><a href="reports.html">Reports & Appeals</a></nav></header>
-<main class="wrap"><section class="page-hero"><div class="kicker">PLAYER SUPPORT</div><h1>Reports <span class="gradient">& appeals.</span></h1><p>A clear route to raise a concern or request a review of a moderation decision.</p></section><section class="page-content"><div class="grid2"><article class="card"><div class="card-icon">⚑</div><h3>Report an issue</h3><p>If you experience rule-breaking or have a concern, use the report option provided in the official GRP Discord. Include relevant context and evidence requested by staff.</p></article><article class="card"><div class="card-icon">↺</div><h3>Appeal a decision</h3><p>If you believe a moderation decision should be reconsidered, follow the official appeal process. Explain your perspective calmly and provide relevant details.</p></article><article class="card"><div class="card-icon">▤</div><h3>What to include</h3><p>Describe what happened, when it happened and who was involved where relevant. Attach only the evidence requested by the support process.</p></article><article class="card"><div class="card-icon">◷</div><h3>Allow time for review</h3><p>Submitting a report or appeal does not guarantee a particular outcome. Avoid duplicate submissions or pressuring staff for an immediate response.</p></article></div><div class="notice">Reports and appeals are currently handled through the official GRP Discord. This website does not submit or store support requests.</div><div class="callout"><div><h2>Open the official support channels.</h2><p>Join GRP and use the report or appeal option provided by the server.</p></div><a class="btn" href="https://discord.gg/lrpeh" target="_blank" rel="noopener">Open Discord ↗</a></div></section></main>
-<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a><p>© <span id="year"></span> GRP | Global Roleplay.</p></div><div class="footer-links"><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="rules.html">Rules</a><a href="faq.html">FAQ</a><a href="https://discord.gg/lrpeh">Discord ↗</a></div></div></footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b70">
+<meta name="description" content="Submit a report or appeal to the GRP Global Roleplay staff team.">
+<title>Reports & Appeals | GRP</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.support-form{display:grid;gap:16px}
+.form-field{display:grid;gap:7px}
+.form-field label{font-size:13px;font-weight:800;color:var(--text)}
+.form-field input,.form-field select,.form-field textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);font:inherit;font-size:14px;outline:none}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:#5796ff;box-shadow:0 0 0 3px #3978ff22}
+.form-field textarea{min-height:145px;resize:vertical}
+.form-help{color:var(--muted);font-size:12px}
+.form-status{min-height:24px;color:var(--cyan);font-size:13px}
+.form-submit:disabled{opacity:.6;cursor:wait;transform:none}
+.hp-field{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+</style>
+</head>
+<body>
+<header class="topbar">
+<div class="announcement"><div class="wrap announcement-inner"><span class="announcement-message"><i class="pulse"></i> YOUR WORLD. YOUR STORY. / GLOBAL ROLEPLAY</span><a href="https://discord.gg/lrpeh" target="_blank" rel="noopener">JOIN THE COMMUNITY ↗</a></div></div>
+<div class="wrap nav">
+<a class="brand" href="index.html"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a>
+<nav class="links"><a href="index.html">Home</a><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="news.html">News</a><a href="faq.html">FAQ</a></nav>
+<div class="nav-actions"><button class="theme-btn" id="themeToggle" aria-label="Toggle colour theme">☼</button><a class="btn" href="https://discord.gg/lrpeh" target="_blank" rel="noopener">Join GRP ↗</a><button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button></div>
+</div>
+<nav class="mobile-panel" id="mobilePanel"><a href="index.html">Home</a><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a href="rules.html">Rules</a><a href="reports.html">Reports & Appeals</a></nav>
+</header>
+
+<main class="wrap">
+<section class="page-hero"><div class="kicker">PLAYER SUPPORT</div><h1>Reports <span class="gradient">& appeals.</span></h1><p>Send a report about a concern or request a review of a moderation decision. Your submission will be stored for the GRP staff team.</p></section>
+<section class="page-content">
+<div class="grid2">
+<article class="card">
+<div class="card-icon">✎</div>
+<h3>Submit a support request</h3>
+<p class="form-help" style="margin:0 0 20px">Please provide accurate information. Do not submit duplicate requests or include private information that is not needed.</p>
+<form id="supportForm" class="support-form">
+<div class="form-field"><label for="submissionType">Request type</label><select id="submissionType" required><option value="">Choose one</option><option value="report">Player report</option><option value="appeal">Moderation appeal</option></select></div>
+<div class="form-field"><label for="robloxUsername">Roblox username</label><input id="robloxUsername" name="roblox_username" minlength="2" maxlength="32" autocomplete="off" required placeholder="Your Roblox username"></div>
+<div class="form-field"><label for="discordUsername">Discord username</label><input id="discordUsername" name="discord_username" minlength="2" maxlength="80" autocomplete="off" required placeholder="Your Discord username"></div>
+<div class="form-field"><label for="details">Explain what happened</label><textarea id="details" name="details" minlength="20" maxlength="3000" required placeholder="Include the relevant context, what happened and when it happened."></textarea><span class="form-help">20–3000 characters. Keep it clear and respectful.</span></div>
+<div class="form-field"><label for="evidenceUrl">Evidence link (optional)</label><input id="evidenceUrl" name="evidence_url" type="url" maxlength="400" placeholder="https://..."><span class="form-help">Only share links that GRP staff can safely access.</span></div>
+<div class="hp-field" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="btn form-submit" id="submitSupport" type="submit">Submit request ↗</button>
+<p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+</form>
+</article>
+<article class="card">
+<div class="card-icon">◷</div><h3>What happens next?</h3>
+<p>Your request is saved securely for staff review. Please allow time for the team to assess the information.</p>
+<div class="checks">
+<div class="check"><span class="tick">✓</span><span><b>Be specific.</b> Include the relevant usernames, context and approximate date.</span></div>
+<div class="check"><span class="tick">✓</span><span><b>Use evidence carefully.</b> Share only relevant links and do not post anyone's private details.</span></div>
+<div class="check"><span class="tick">✓</span><span><b>Be patient.</b> A submission does not guarantee a particular outcome.</span></div>
+<div class="check"><span class="tick">✓</span><span><b>Need help?</b> You can also contact GRP through the official Discord.</span></div>
+</div>
+<div style="margin-top:24px"><a class="btn secondary" href="https://discord.gg/lrpeh" target="_blank" rel="noopener">Open GRP Discord ↗</a></div>
+</article>
+</div>
+<div class="notice">Do not use this form for emergencies or to share passwords, payment details, or other sensitive information.</div>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a><p>© <span id="year"></span> GRP | Global Roleplay.</p></div><div class="footer-links"><a href="server.html">Server Hub</a><a href="about.html">About</a><a href="rules.html">Rules</a><a href="faq.html">FAQ</a><a href="https://discord.gg/lrpeh">Discord ↗</a></div></div></footer>
+<script>
+const supportForm=document.getElementById('supportForm');
+supportForm?.addEventListener('submit',async(event)=>{
+ event.preventDefault();
+ const status=document.getElementById('formStatus');
+ const button=document.getElementById('submitSupport');
+ if(document.getElementById('website').value)return;
+ const payload={
+  submission_type:document.getElementById('submissionType').value,
+  roblox_username:document.getElementById('robloxUsername').value.trim(),
+  discord_username:document.getElementById('discordUsername').value.trim(),
+  details:document.getElementById('details').value.trim(),
+  evidence_url:document.getElementById('evidenceUrl').value.trim()
+ };
+ button.disabled=true;button.textContent='Sending…';status.textContent='Submitting your request…';
+ try{
+  const response=await fetch('https://vlskzejpxxfocgwpphaj.supabase.co/functions/v1/grp-support',{
+   method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
+  });
+  const result=await response.json();
+  if(!response.ok||!result.success)throw new Error(result.error||'Submission failed.');
+  supportForm.reset();
+  status.textContent='Request received. Reference: '+String(result.reference||'saved').slice(0,8).toUpperCase()+'.';
+ }catch(error){status.textContent=error.message||'Could not submit. Please try again later.';}
+ finally{button.disabled=false;button.textContent='Submit request ↗';}
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

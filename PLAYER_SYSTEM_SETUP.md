@@ -5,7 +5,7 @@
 1. In Supabase Authentication > Sign In / Providers, enable Discord and enter the Discord application's client ID and client secret.
 2. In Discord Developer Portal, add this OAuth redirect URI to the Discord application:
    \`https://vlskzejpxxfocgwpphaj.supabase.co/auth/v1/callback\`
-3. In Supabase Authentication > URL Configuration, set the Site URL to the GRP Pages site and allow these redirects:
+3. In Supabase Authentication > URL Configuration, set the Site URL to:\n   `https://botsystudios.github.io/GRP---Global-Roleplay/`\n\n   Add these URLs to the redirect allowlist:
    - \`https://botsystudios.github.io/GRP---Global-Roleplay/player.html\`
    - \`https://botsystudios.github.io/GRP---Global-Roleplay/reports.html\`
 

@@ -14,6 +14,9 @@
 <section class="section" style="padding:35px 0 0"><div class="section-head"><div class="kicker">YOUR SUBMISSIONS</div><h2>Report <span class="gradient">tracker.</span></h2><p class="muted">Only reports submitted while signed in to this Discord account can appear here. Staff-only notes are never displayed.</p></div><article class="card portal-card"><div id="reportsList"><div class="portal-empty">Loading your reports…</div></div></article><div style="margin-top:18px"><a class="btn secondary" href="reports.html">Submit a report or appeal ↗</a></div></section></div>
 </section></main>
 <footer class="site-footer"><div class="wrap footer-inner"><div class="footer-brand"><a class="brand" href="index.html"><span class="crest">GRP</span><span>GLOBAL ROLEPLAY<small>YOUR WORLD. YOUR STORY.</small></span></a><p>© <span id="year"></span> GRP | Global Roleplay.</p></div><div class="footer-links"><a href="server.html">Server Hub</a><a href="reports.html">Support</a><a href="https://discord.gg/lrpeh">Discord ↗</a></div></div></footer>
+<script>
+(()=>{const button=document.getElementById("discordLogin"),status=document.getElementById("loginStatus");if(button&&status){button.addEventListener("click",()=>{status.textContent="Button detected. Checking the sign-in script…";},{once:true});window.addEventListener("error",event=>{status.textContent="The portal script encountered an error while loading. Please tell GRP support.";});}})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js" onerror="this.onerror=null;this.src='https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js'"></script><script src="script.js"></script>
 <script>
 const SUPABASE_URL="https://vlskzejpxxfocgwpphaj.supabase.co",SUPABASE_KEY="sb_publishable_F4ouV9MrGUY5woxv4APYBQ_NQoox7_p",PLAYER_API=SUPABASE_URL+"/functions/v1/grp-player";
